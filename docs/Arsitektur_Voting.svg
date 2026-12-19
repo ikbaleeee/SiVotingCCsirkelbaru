@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050" role="img" aria-labelledby="title desc">
+<title id="title">Arsitektur Aplikasi Voting</title>
+<desc id="desc">Lima layanan Docker Compose. Pengguna mengirim pilihan ke vote; vote mendorong suara ke Redis; worker mengambil antrean Redis dan menyimpan ke PostgreSQL; result membaca database dan menampilkan hasil kepada pengguna.</desc>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 12 6 L 0 12 z" fill="#087F8C"/></marker></defs>
+<rect width="1600" height="1050" fill="#FFFFFF"/>
+<text x="60" y="83" font-family="Arial, Liberation Sans, sans-serif" font-size="54" font-weight="700" fill="#123047" text-anchor="start">Arsitektur Aplikasi Voting</text>
+<text x="60" y="137" font-family="Arial, Liberation Sans, sans-serif" font-size="34" font-weight="400" fill="#41576A" text-anchor="start">Lima layanan pada Docker Compose</text>
+<rect x="60" y="169" width="1480" height="2" rx="0" fill="#E0E8ED" stroke="none" stroke-width="2"/>
+<ellipse cx="250" cy="342.5" rx="200" ry="117.5" fill="#EDF3F7" stroke="#819BAE" stroke-width="2"/>
+<text x="250" y="317" font-family="Arial, Liberation Sans, sans-serif" font-size="44" font-weight="700" fill="#123047" text-anchor="middle">Pengguna</text>
+<text x="250" y="367" font-family="Arial, Liberation Sans, sans-serif" font-size="36" font-weight="400" fill="#41576A" text-anchor="middle">Browser</text>
+<text x="250" y="414" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#41576A" text-anchor="middle">Kirim &amp; lihat suara</text>
+<rect x="600" y="225" width="400" height="235" rx="18" fill="#FFFFFF" stroke="#B9CBD5" stroke-width="2"/>
+<rect x="625" y="247" width="52" height="5" rx="2" fill="#087F8C" stroke="none" stroke-width="2"/>
+<text x="625" y="299" font-family="Arial, Liberation Sans, sans-serif" font-size="46" font-weight="700" fill="#123047" text-anchor="start">vote</text>
+<text x="625" y="344" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#41576A" text-anchor="start">Python / Flask</text>
+<text x="625" y="389" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#41576A" text-anchor="start">Halaman voting</text>
+<text x="625" y="435" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#41576A" text-anchor="start">localhost:8080 → 80</text>
+<rect x="1150" y="225" width="400" height="235" rx="18" fill="#FFFFFF" stroke="#B9CBD5" stroke-width="2"/>
+<rect x="1175" y="247" width="52" height="5" rx="2" fill="#087F8C" stroke="none" stroke-width="2"/>
+<text x="1175" y="299" font-family="Arial, Liberation Sans, sans-serif" font-size="46" font-weight="700" fill="#123047" text-anchor="start">redis</text>
+<text x="1175" y="344" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#41576A" text-anchor="start">Redis</text>
+<text x="1175" y="389" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#41576A" text-anchor="start">Antrean: votes</text>
+<text x="1175" y="435" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#41576A" text-anchor="start">Port internal: 6379</text>
+<rect x="50" y="635" width="400" height="260" rx="18" fill="#FFFFFF" stroke="#B9CBD5" stroke-width="2"/>
+<rect x="75" y="657" width="52" height="5" rx="2" fill="#087F8C" stroke="none" stroke-width="2"/>
+<text x="75" y="709" font-family="Arial, Liberation Sans, sans-serif" font-size="46" font-weight="700" fill="#123047" text-anchor="start">result</text>
+<text x="75" y="754" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#41576A" text-anchor="start">Node.js / Socket.IO</text>
+<text x="75" y="799" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#41576A" text-anchor="start">Halaman hasil</text>
+<text x="75" y="848" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#41576A" text-anchor="start">localhost:8081 → 80</text>
+<rect x="600" y="635" width="400" height="260" rx="18" fill="#FFFFFF" stroke="#B9CBD5" stroke-width="2"/>
+<rect x="625" y="657" width="52" height="5" rx="2" fill="#087F8C" stroke="none" stroke-width="2"/>
+<text x="625" y="709" font-family="Arial, Liberation Sans, sans-serif" font-size="46" font-weight="700" fill="#123047" text-anchor="start">db</text>
+<text x="625" y="754" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#41576A" text-anchor="start">PostgreSQL 15</text>
+<text x="625" y="797" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#41576A" text-anchor="start">Tabel: votes</text>
+<text x="625" y="838" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#41576A" text-anchor="start">Volume: db-data</text>
+<text x="625" y="879" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#41576A" text-anchor="start">Port internal: 5432</text>
+<rect x="1150" y="635" width="400" height="260" rx="18" fill="#FFFFFF" stroke="#B9CBD5" stroke-width="2"/>
+<rect x="1175" y="657" width="52" height="5" rx="2" fill="#087F8C" stroke="none" stroke-width="2"/>
+<text x="1175" y="709" font-family="Arial, Liberation Sans, sans-serif" font-size="46" font-weight="700" fill="#123047" text-anchor="start">worker</text>
+<text x="1175" y="754" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#41576A" text-anchor="start">.NET</text>
+<text x="1175" y="799" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#41576A" text-anchor="start">Pemroses suara</text>
+<text x="1175" y="848" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#41576A" text-anchor="start">Ambil → simpan</text>
+<path d="M450,342.5 L600,342.5" fill="none" stroke="#087F8C" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M1000,342.5 L1150,342.5" fill="none" stroke="#087F8C" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M1350,460 L1350,635" fill="none" stroke="#087F8C" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M1150,765 L1000,765" fill="none" stroke="#087F8C" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M600,765 L450,765" fill="none" stroke="#087F8C" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M250,635 L250,460" fill="none" stroke="#087F8C" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="525" y="286" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#087F8C" text-anchor="middle">kirim</text>
+<text x="525" y="323" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#087F8C" text-anchor="middle">pilihan</text>
+<text x="1075" y="286" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#087F8C" text-anchor="middle">RPUSH</text>
+<text x="1075" y="323" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#087F8C" text-anchor="middle">suara</text>
+<text x="1075" y="708" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#087F8C" text-anchor="middle">INSERT /</text>
+<text x="1075" y="745" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#087F8C" text-anchor="middle">UPDATE</text>
+<text x="525" y="708" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#087F8C" text-anchor="middle">hasil</text>
+<text x="525" y="745" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#087F8C" text-anchor="middle">query</text>
+<text x="1375" y="535" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#087F8C" text-anchor="start">LPOP</text>
+<text x="1375" y="574" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#087F8C" text-anchor="start">oleh worker</text>
+<text x="280" y="535" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#087F8C" text-anchor="start">hasil</text>
+<text x="280" y="574" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#087F8C" text-anchor="start">voting</text>
+<rect x="60" y="943" width="1480" height="2" rx="0" fill="#E0E8ED" stroke="none" stroke-width="2"/>
+<text x="60" y="993" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="400" fill="#41576A" text-anchor="start">Panah menunjukkan aliran data; worker mengambil antrean dan result membaca database.</text>
+</svg>
