@@ -1,0 +1,38 @@
+PROYEK VOTING - TUGAS BESAR CLOUD COMPUTING
+
+1. Instal Docker Desktop jika belum ada:
+   https://docs.docker.com/get-started/get-docker/
+   Ikuti petunjuk WSL 2 jika diminta. Gunakan Linux containers.
+
+2. Ekstrak seluruh ZIP ini, lalu buka folder example-voting-app.
+   Jangan menjalankan file langsung dari tampilan isi ZIP.
+
+3. Buka Docker Desktop dan tunggu engine siap/running.
+
+4. Klik dua kali JALANKAN.cmd.
+   Build pertama mengunduh image dan dependensi; perlu internet.
+   Web kelompok akan dibuka setelah Compose berhasil menjalankan layanan.
+
+5. Alamat aplikasi:
+   http://localhost:8080  = halaman voting
+   http://localhost:8081  = halaman hasil
+   http://localhost:8090  = halaman web kelompok
+
+6. Identitas kelompok:
+   Edit web-kelompok/index.html di VS Code atau editor teks.
+   Ganti [Nomor], [Nama Anggota ...], dan [Isi NPM].
+   Jalankan JALANKAN.cmd lagi untuk membangun ulang perubahan.
+
+7. Klik BERHENTI.cmd untuk menghentikan proyek tanpa menghapus volume.
+
+Alternatif terminal, dari folder yang memiliki docker-compose.yml:
+   docker compose up -d --build
+   docker compose ps
+
+Baca README-TUGAS-CC.md untuk panduan utama.
+Baca docs/PANDUAN-PERCOBAAN.md untuk gangguan, monitoring, dan backup.
+Diagram dan lima fungsi layanan ada di docs/ARSITEKTUR.md.
+
+Paket berisi kode dan panduan proyek. Docker Engine tidak tersedia di
+lingkungan penyusunan, sehingga build dan enam container belum diuji
+langsung. Jalankan di laptop untuk mengecek hasil dan mengambil bukti.
